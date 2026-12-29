@@ -1,1 +1,1 @@
-{"name":"ND Money — Money Tracker","short_name":"ND Money","start_url":"./","scope":"./","display":"standalone","background_color":"#f5f5f1","theme_color":"#f3c522","icons":[{"src":"icon.svg","sizes":"any","type":"image/svg+xml","purpose":"any"}]}
+{"id":"./","name":"ND Money","short_name":"ND Money","start_url":"./","scope":"./","display":"standalone","background_color":"#f4f6f4","theme_color":"#102d26","icons":[{"src":"icon-192.png","sizes":"192x192","type":"image/png"},{"src":"icon-512.png","sizes":"512x512","type":"image/png"}]}
